@@ -87,7 +87,9 @@ Lis-le avant de chercher quoi que ce soit. Il est écrit pour être suivi seul.
 ## Le plus utile, par ordre décroissant
 
 **Recueillir les souvenirs** de la personne que tu aides, pendant qu'elle est là pour les dire.
-Aucune archive ne les remplacera, et c'est la seule source qui disparaît.
+Aucune archive ne les remplacera, et c'est la seule source qui disparaît. Ce sera vite fait :
+au-delà des arrière-grands-parents, plus personne ne se rappelle rien. C'est peu, et c'est
+irremplaçable.
 
 **Vérifier une piste marquée ⚠️** sur les registres en ligne des Archives départementales,
 gratuits et libres d'accès pour presque tous les départements.

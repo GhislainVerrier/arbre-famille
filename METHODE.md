@@ -186,6 +186,18 @@ l'arbre marqué PISTE ou SUPPOSÉ selon sa force, et il sera vérifié sur les a
 possible. Cela n'enlève rien à sa valeur — beaucoup de branches de cet arbre n'ont démarré que
 parce que quelqu'un se rappelait un nom de commune.
 
+**Le témoignage est rare, et vite épuisé.** Ne te fais pas d'illusion sur son volume : une
+personne connaît ses grands-parents, entrevoit ses arrière-grands-parents, et au-delà ne sait
+plus rien. Trois générations, parfois quatre, et la source se tarit. Sur un arbre de plusieurs
+centaines de personnes, cela représente une poignée de fiches. Recueille-les d'abord, parce
+qu'elles disparaissent avec les gens et qu'aucune archive ne les remplacera — mais sache que
+l'essentiel du travail, derrière, est du dépouillement d'actes, un registre après l'autre.
+
+**Sauf là où les archives n'existent pas.** Pour les pays dont l'état civil n'est pas en ligne —
+le Maroc, une grande partie de l'Afrique, et bien d'autres — le témoignage n'est pas une source
+d'appoint, c'est **la seule source**. Là, une conversation d'une heure avec un parent âgé vaut
+tous les registres du monde, et elle ne se rattrapera pas.
+
 **Demande toujours s'il reste des papiers.** Un livret de famille, un faire-part, une photo
 annotée au dos, un carnet militaire, un acte de propriété : les familles en conservent sans le
 savoir, et un livret de famille vaut dix heures d'archives. Deux livrets, de 1904 et de 1954, ont
