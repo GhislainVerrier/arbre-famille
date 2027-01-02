@@ -151,7 +151,47 @@ manifeste IIIF, le nombre total de vues s'y lit et confirme la référence.
 l'orthographe d'origine. C'est ce qui permet de rediscuter une lecture sans rouvrir l'image :
 « Le 11 Janvier 1673 mourut Le Maire Jacquot Perrin de Pont avec tous ses droits ».
 
-## 8. Comment on documente une recherche **négative**
+## 8. Comment on documente un souvenir
+
+Un souvenir de famille est une source, au même titre qu'un acte — pas de la même force, mais de
+la même dignité. Il se cite donc, lui aussi, et de la même façon : **qui l'a dit, quand, et
+comment cette personne le sait**.
+
+> Témoignage d'une petite-fille, recueilli le 29 décembre 2026 : « ma grand-mère disait qu'il
+> était boucher à Malzéville ». Elle ne l'a pas connu elle-même.
+
+Cette dernière précision n'est pas un détail. **Distingue toujours le vu du rapporté** : « je
+l'ai connu, il habitait au-dessus de la boutique » n'a pas le même poids que « ma mère disait
+que… », qui est déjà un souvenir de souvenir. Écris lequel des deux c'est.
+
+**Les souvenirs et les archives ne se trompent pas sur les mêmes choses.** Un témoignage est
+souvent juste sur ce qu'aucun registre n'enregistre — un surnom, un métier réel différent du
+métier déclaré, une migration, une brouille, un enfant dont on ne parlait pas — et souvent faux
+sur les dates, qui glissent de plusieurs années sans que personne s'en aperçoive. Recueille donc
+les faits avec gourmandise et les dates avec méfiance.
+
+**Quand un souvenir contredit un acte, l'acte gagne** — mais le souvenir ne disparaît pas pour
+autant : il devient une note qui explique l'écart. Dans cet arbre, un témoignage plaçait une
+naissance dans une ville et un décès dans une autre ; l'acte a donné les vraies communes, et la
+note a gardé trace de ce que la famille croyait, parce que c'est une information sur la famille.
+
+**Ne nettoie pas les hésitations.** C'est le travers le plus tentant quand on aide quelqu'un à
+écrire : transformer « il est parti en Algérie, je ne sais plus quand, avant la guerre je crois »
+en « parti en Algérie avant 1939 ». Tu viens de fabriquer une date. Garde les mots tels quels,
+avec le « je crois » et le « je ne sais plus » : ce sont eux qui disent la fiabilité, et les
+retirer fait passer une incertitude pour un fait.
+
+**Un souvenir non corroboré porte une réserve**, comme n'importe quoi d'autre : il entre dans
+l'arbre marqué PISTE ou SUPPOSÉ selon sa force, et il sera vérifié sur les actes quand ce sera
+possible. Cela n'enlève rien à sa valeur — beaucoup de branches de cet arbre n'ont démarré que
+parce que quelqu'un se rappelait un nom de commune.
+
+**Demande toujours s'il reste des papiers.** Un livret de famille, un faire-part, une photo
+annotée au dos, un carnet militaire, un acte de propriété : les familles en conservent sans le
+savoir, et un livret de famille vaut dix heures d'archives. Deux livrets, de 1904 et de 1954, ont
+fondé une branche entière de cet arbre.
+
+## 9. Comment on documente une recherche **négative**
 
 C'est la partie que tout le monde néglige, et c'est peut-être la plus précieuse. **Une recherche
 qui n'a rien donné est un résultat**, à condition d'être écrite. Sinon, quelqu'un la refera dans
@@ -177,7 +217,7 @@ supposé un frère prénommé Eugène ; après dépouillement complet, elle a é
 n'existait pas. C'est exactement ce qu'il faut faire : une hypothèse réfutée se consigne comme
 réfutée, elle ne s'efface pas en silence.
 
-## 9. Le vocabulaire des réserves
+## 10. Le vocabulaire des réserves
 
 Tout ce qui n'est pas prouvé reste dans l'arbre, mais **marqué**, et le mot employé dit
 précisément le degré de doute :
@@ -194,7 +234,7 @@ précisément le degré de doute :
 **Ne retire jamais une réserve sans avoir lu l'acte toi-même.** Et quand tu en retires une,
 dis par quel acte.
 
-## 10. Comment on propose une modification
+## 11. Comment on propose une modification
 
 On ne touche pas aux pages : `index.html` et `carte.html` sont **engendrés** et seraient écrasés.
 
@@ -206,7 +246,26 @@ Quelqu'un les traduira dans les fichiers de l'arbre, avec les réserves qui conv
 N'essaie pas d'écrire du GEDCOM : le format date de 1985, les identifiants doivent rester
 cohérents entre trois fichiers, et chaque ajout se contrôle ensuite. Le texte suffit.
 
-## 11. Ce qu'on ne fait pas
+### Avant de renvoyer un fichier, relis-le avec cette liste
+
+Une contribution de la famille doit tenir le même niveau d'exigence que le reste de l'arbre, sans
+quoi elle y introduira précisément les erreurs qu'on passe des mois à en retirer. Cinq questions
+suffisent à le vérifier :
+
+1. **Chaque affirmation dit d'où elle vient.** Un acte avec sa cote, ou un témoignage avec le nom
+   de qui l'a dit et la date. Pas de phrase orpheline.
+2. **Le vu et le rapporté sont distingués.** « Je l'ai connu » ou « ma mère disait » : c'est écrit.
+3. **Aucune date n'a été fabriquée.** Relis les « je crois », les « avant la guerre », les « vers
+   les années soixante » : ils sont encore là, tels quels, et n'ont pas été convertis en chiffres.
+4. **Ce qui n'est pas sûr est marqué** PISTE, SUPPOSÉ ou NON ÉTABLI, selon le §10.
+5. **Rien n'a été retiré.** Si une information contredit l'arbre, ajoute-la en disant qu'elle le
+   contredit ; ne corrige pas en écrasant, on tranchera sur l'acte.
+
+Si tu hésites entre deux formulations, choisis **la plus prudente et la plus longue**. Une phrase
+qui dit « peut-être », « il me semble » ou « à vérifier » a infiniment plus de valeur qu'une phrase
+nette qui se révélera fausse : la première se vérifie, la seconde se propage.
+
+## 12. Ce qu'on ne fait pas
 
 **On ne contourne aucune protection.** Les visionneuses d'archives ont des limites de
 consultation et des murs anti-robots (Cloudflare, Anubis). Si l'un se déclenche, **ralentis** —
