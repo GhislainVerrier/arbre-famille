@@ -75,13 +75,21 @@ modifiable que par son propriétaire. Si elle t'a été partagée et que tu y vo
 laisse un commentaire dessus ou signale-le : ne recrée pas un artefact de ton côté, il
 divergerait aussitôt.
 
-## Si tu cherches à aider pour de bon
+## La méthode, en détail
 
-Le plus utile, par ordre décroissant : **recueillir les souvenirs** de la personne que tu aides,
-pendant qu'elle est là pour les dire ; **vérifier une piste marquée ⚠️** sur les registres en
-ligne des Archives départementales, gratuits et libres d'accès pour presque tous les
-départements ; **lire un acte** que quelqu'un n'arrive pas à déchiffrer.
+Tout ce qui précède, ce sont les règles. **Le comment est dans [METHODE.md](METHODE.md)** :
+où chercher et dans quel ordre, comment aller vite avec les tables plutôt que de feuilleter,
+les pièges de lecture qui coûtent des mois, comment citer une source pour qu'elle soit
+vérifiable, comment consigner une recherche qui n'a rien donné — et ce qu'on ne fait jamais.
 
-Deux pièges de paléographie qui ont déjà coûté des mois ici : le V majuscule se confond avec un F,
-et un H initial bouclé se lit V — un HAILLANT a passé des années indexé VAILLANT. Quand un nom
-reste introuvable, doute de la lettre avant de douter de la personne.
+Lis-le avant de chercher quoi que ce soit. Il est écrit pour être suivi seul.
+
+## Le plus utile, par ordre décroissant
+
+**Recueillir les souvenirs** de la personne que tu aides, pendant qu'elle est là pour les dire.
+Aucune archive ne les remplacera, et c'est la seule source qui disparaît.
+
+**Vérifier une piste marquée ⚠️** sur les registres en ligne des Archives départementales,
+gratuits et libres d'accès pour presque tous les départements.
+
+**Lire un acte** que quelqu'un n'arrive pas à déchiffrer, et en transcrire le passage utile.
